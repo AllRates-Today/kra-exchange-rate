@@ -32,35 +32,74 @@ The image is rendered live from the keyless endpoint, so it follows the tax auth
 
 <!-- daily-table:start -->
 <details>
-<summary>Table as text: published 2026-11-23 by Kenya Revenue Authority — 21 rates. Updated 2026-11-25.</summary>
+<summary>Table as text: published 2026-11-30 by Kenya Revenue Authority — 67 rates, first 60 shown. Updated 2026-11-30.</summary>
 
 | Base | Quote | Type | Rate |
 | --- | --- | --- | ---: |
-| AED | KES | weekly | 35.39 |
-| AUD | KES | weekly | 86.56 |
-| BIF | KES | weekly | 0.043290043 |
-| CAD | KES | weekly | 90.73 |
-| CHF | KES | weekly | 154.36 |
-| CNY | KES | weekly | 19.48 |
-| DKK | KES | weekly | 19.09 |
-| EUR | KES | weekly | 142.71 |
-| GBP | KES | weekly | 170.35 |
-| HKD | KES | weekly | 16.58 |
-| INR | KES | weekly | 1.39 |
-| JPY | KES | weekly | 0.8171 |
-| NOK | KES | weekly | 13.31 |
-| RWF | KES | weekly | 0.088028169 |
-| SAR | KES | weekly | 34.65 |
-| SEK | KES | weekly | 12.76 |
-| SGD | KES | weekly | 100.74 |
-| TZS | KES | weekly | 0.048923679 |
-| UGX | KES | weekly | 0.030778701 |
-| USD | KES | weekly | 130 |
-| ZAR | KES | weekly | 7.4 |
+| AED | KES | weekly | 35.43 |
+| AOA | KES | weekly | 0.1415 |
+| AUD | KES | weekly | 86.83 |
+| BBD | KES | weekly | 64.619 |
+| BHD | KES | weekly | 345.2005 |
+| BIF | KES | weekly | 0.043327556 |
+| BMD | KES | weekly | 130.1492 |
+| BWP | KES | weekly | 8.681 |
+| BYN | KES | weekly | 43.3571 |
+| CAD | KES | weekly | 91.41 |
+| CHF | KES | weekly | 156.06 |
+| CNY | KES | weekly | 19.55 |
+| COP | KES | weekly | 0.0367 |
+| CZK | KES | weekly | 5.8476 |
+| DKK | KES | weekly | 19.11 |
+| EGP | KES | weekly | 2.3741 |
+| ETB | KES | weekly | 0.7936 |
+| EUR | KES | weekly | 142.89 |
+| FJD | KES | weekly | 56.8557 |
+| GBP | KES | weekly | 170.82 |
+| GHS | KES | weekly | 11.0343 |
+| GMD | KES | weekly | 1.74 |
+| HKD | KES | weekly | 16.61 |
+| HUF | KES | weekly | 0.3856 |
+| IDR | KES | weekly | 0.0071 |
+| ILS | KES | weekly | 39.5951 |
+| INR | KES | weekly | 1.4 |
+| JOD | KES | weekly | 183.5673 |
+| JPY | KES | weekly | 0.8167 |
+| KRW | KES | weekly | 0.0971 |
+| KWD | KES | weekly | 421.3312 |
+| LKR | KES | weekly | 0.3912 |
+| LSL | KES | weekly | 7.4902 |
+| MAD | KES | weekly | 13.0024 |
+| MGA | KES | weekly | 0.0283 |
+| MUR | KES | weekly | 2.778 |
+| MWK | KES | weekly | 0.0751 |
+| MYR | KES | weekly | 31.6011 |
+| MZN | KES | weekly | 2.0372 |
+| NAD | KES | weekly | 7.4902 |
+| NGN | KES | weekly | 0.0959 |
+| NOK | KES | weekly | 13.38 |
+| NPR | KES | weekly | 0.8757 |
+| NZD | KES | weekly | 71.4389 |
+| OMR | KES | weekly | 338.0411 |
+| PGK | KES | weekly | 28.4506 |
+| PHP | KES | weekly | 2.043 |
+| PLN | KES | weekly | 31.9486 |
+| QAR | KES | weekly | 35.6964 |
+| RUB | KES | weekly | 1.5797 |
+| RWF | KES | weekly | 0.088105727 |
+| SAR | KES | weekly | 34.68 |
+| SCR | KES | weekly | 9.3162 |
+| SEK | KES | weekly | 12.77 |
+| SGD | KES | weekly | 100.99 |
+| THB | KES | weekly | 3.8381 |
+| TND | KES | weekly | 42.7125 |
+| TRY | KES | weekly | 2.5645 |
+| TWD | KES | weekly | 3.9511 |
+| TZS | KES | weekly | 0.048402711 |
 
 </details>
 
-Source: [Official rates published by KRA, served by AllRatesToday](https://allratestoday.com/tax-authority-rates-api/kra/). Rates are as printed by the tax authority; AllRatesToday is not affiliated with it.
+[Full table on the Kenya Revenue Authority rates page](https://allratestoday.com/tax-authority-rates-api/kra/) · Source: [Official rates published by KRA, served by AllRatesToday](https://allratestoday.com/tax-authority-rates-api/kra/). Rates are as printed by the tax authority; AllRatesToday is not affiliated with it.
 <!-- daily-table:end -->
 
 ## 📦 Installation
